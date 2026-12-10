@@ -20,7 +20,7 @@
 ## 협업 설정
 
 - 설계·작업 상태 기록 위치: 이 파일의 "현재 요청" 항목과 TEST_REPORT.md
-- 작업 브랜치 또는 작업 폴더: 미정 (git 소유권 경고로 확인 못 함)
+- 작업 브랜치 또는 작업 폴더: origin/main → dev → feature/<작업ID>-<요약> (원격: github.com/eva01sin/usagi_alarm). main은 릴리스 때만.
 - 변경 전 테스트 결과와 알려진 실패: v1.2.7 기준 단위 16개·통합 13개 통과(TEST_REPORT.md)
 - 필수 자동 검증 / 수동 확인 절차: assembleDebug·assembleDebugAndroidTest·testDebugUnitTest·lintDebug, 에뮬레이터 통합 `all`
 - 핵심 사용자 흐름과 통합 확인 기준: 알람 설정 → 사전 알림 → 본 알람 → `5분만...`/끄기, 뒤로·홈 종료 시 알람 해제, 재부팅 후 복원, 위젯 현재 시각 표시와 얼굴 버튼 켜기/끄기
