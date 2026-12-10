@@ -17,6 +17,10 @@
 - 커밋 메시지와 PR 설명에 `Co-Authored-By: Claude ...` 같은 부저자·생성 표기를 넣지 않습니다.
 - 프로젝트 정보와 작업 기록은 `PROJECT_CONTEXT.md`에 둡니다.
 
+## 응답 대기
+
+- 응답 대기 시간(선택, 기본 10분): 비중대 질문에 사용자가 답하지 않을 때 추천값으로 진행하기까지 기다리는 시간입니다. 중대한 건은 무제한 대기합니다.
+
 ## 산출물 위치
 
 이 프로젝트는 기존 관례를 유지합니다. 템플릿 기본 경로(`docs/manuals/`, `docs/test-reports/`)를 쓰지 않습니다.
@@ -44,7 +48,6 @@
   `adb -s emulator-5554 shell am instrument -w -e scenario <이름|all> com.usagi.alarm.test/com.usagi.alarm.AlarmInstrumentation`
   시나리오 이름은 `AlarmInstrumentation.java`의 `run("...", ...)` 호출에서 확인합니다.
 - 알람·위젯 관련 변경은 단위 테스트만으로 통과 처리하지 않고 통합 시나리오(`all`)까지 실행합니다. 실제 휴대폰·절전 정책·정확한 알람 권한 없는 기기는 에뮬레이터로 검증되지 않으므로 보고서의 "미검증"에 명시합니다.
-- 이 폴더는 과거 Codex 샌드박스 계정 소유라 git이 `dubious ownership`을 낼 수 있습니다. `git config --global`을 임의로 바꾸지 말고 사용자에게 확인합니다.
 
 ### 릴리스 규칙
 - 버전을 올릴 때 `app/build.gradle`의 `versionCode`·`versionName`, 화면 하단 버전 표기, README의 APK 링크·파일명, 업데이트 내역, TEST_REPORT.md를 함께 갱신합니다.
